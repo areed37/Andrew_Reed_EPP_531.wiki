@@ -85,7 +85,7 @@ cat Minus_genes.txt | grep "MG" | wc -l
 # 226
 
 #25
-head -n 250 mgGenes.txt | tail -n1
+head -n 250 mgGenes.txt | tail -n 1
 # MG_228  274653  275135  +       dhfR
 
 #26
