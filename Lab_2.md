@@ -33,7 +33,11 @@ less zebravsMG.txt
 #10
 spack load diamond@2.0.4
 diamond makedb --in zebrafish.1.protein.faa -d zebrafish
+# this did not work
 diamond blastp -q Araport11_pep_20220914 -d zebrafish.dmnd -o ArabidopsisvsZebrafish
+# so i used this instead
+diamond blastp -q ../Commandline_Lab/Data/mgProteome.fasta -d zebrafish.dmnd -o ArabidopsisvsZebrafish
+
 
 
 ```
