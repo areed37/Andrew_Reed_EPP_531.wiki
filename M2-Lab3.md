@@ -7,9 +7,11 @@ cd busco
 #need to move the fasta instead of linking to it.
 cp Sassafras_V1.0_with_Hi-C_1700_0.45_group.hic.hap2.p_ctg.noseq.fasta .
 
-
-
+#checking that busco runs
 singularity exec -B $PWD /sphinx_local/images/ezlabgva-busco-v5.6.1_cv1.img busco --help
+
+#running busco (done by another group member)
+singularity exec -B $PWD /sphinx_local/images/ezlabgva-busco-v5.6.1_cv1.img busco -i Genome.fasta -m genome -l embryophyta -c 5 -o busco_results
 
 spack load py-pandas/wbl4hvd
 spack load py-biopython/2kcwn4f
