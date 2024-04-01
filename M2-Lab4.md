@@ -1,4 +1,4 @@
-###Scaffolding
+### Scaffolding
 
 ```
 mkdir Juicer
