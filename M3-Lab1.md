@@ -1,4 +1,4 @@
-
+### Genome Annotation
 ```
 #linking input data
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Genome_Hap2.fasta .
